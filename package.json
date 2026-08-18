@@ -1,0 +1,23 @@
+{
+  "name": "valentine-ko-ja",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:ja": "VITE_LOCALE=ja vite",
+    "build": "vite build",
+    "build:ja": "VITE_LOCALE=ja vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tailwindcss": "^4.1.14",
+    "vite": "^7.1.0"
+  }
+}

@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Pink fill with a hard white pixel outline — the headline treatment. */
+.text-outline-white {
+  color: #e6195e;
+  text-shadow:
+    2px 2px 0 #fff, -2px -2px 0 #fff, 2px -2px 0 #fff, -2px 2px 0 #fff,
+    0px 2px 0 #fff, 0px -2px 0 #fff, 2px 0px 0 #fff, -2px 0px 0 #fff;
+}
+
+.floating-heart {
+  bottom: -20px;
+  animation-name: floatUp;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1) rotate(0deg); opacity: 0; }
+  10% { opacity: 0.8; }
+  90% { opacity: 0.8; }
+  100% { transform: translateY(-100vh) scale(1.5) rotate(45deg); opacity: 0; }
+}
+
+/* A heart drawn entirely out of box-shadow squares. */
+.css-pixel-heart {
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  background: transparent;
+  box-shadow:
+    -4px -4px 0 #ff3366, 4px -4px 0 #ff3366, -8px 0 0 #ff3366, -4px 0 0 #ff3366,
+    4px 0 0 #ff3366, 8px 0 0 #ff3366, -4px 4px 0 #ff3366, 0 4px 0 #ff3366,
+    4px 4px 0 #ff3366, 0 8px 0 #ff3366;
+  margin: 8px;
+}
+
+/* Lets the YES/NO labels scale with the button art via cqw units. */
+.pixel-btn {
+  container-type: inline-size;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes bounceIn {
+  0% { opacity: 0; transform: scale(0.3); }
+  50% { opacity: 1; transform: scale(1.05); }
+  70% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+.animate-bounce-in {
+  animation: bounceIn 0.5s cubic-bezier(0.87, 0, 0.13, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}

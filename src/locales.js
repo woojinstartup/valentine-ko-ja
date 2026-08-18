@@ -3,8 +3,8 @@ export const locales = {
   ko: {
     lang: "ko",
     dateLocale: "ko-KR",
-    title: "나랑 사귈래?",
-    description: "픽셀 아트로 만든 고백 페이지. 싫어 버튼은 눌러봤자 소용없어요.",
+    title: "나랑 데이트할래?",
+    description: "픽셀 아트로 만든 데이트 신청 페이지. 싫어 버튼은 눌러봤자 소용없어요.",
     // Fonts: Galmuri is a Korean pixel typeface (SIL OFL).
     fontUI: "Galmuri11",
     fontNote: "Galmuri14",
@@ -12,7 +12,7 @@ export const locales = {
     noteSize: "28px",
     fontHref: "https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css",
 
-    question: "나랑 사귈래?",
+    question: "나랑 데이트할래?",
     yes: "좋아!",
     no: "싫어",
     // Shown under the NO button, escalating with each press. Index 0 never shows.
@@ -31,7 +31,7 @@ export const locales = {
     pressToContinue: "눌러서 계속하기 ➔",
 
     pickADate: "날짜를 골라줘",
-    pickADateSub: "우리 귀여운 계획을 실행할 날.",
+    pickADateSub: "우리 데이트, 언제가 좋아?",
     continue: "계속하기 ➔",
 
     whatWouldYouLikeToDo: "뭐 하고 싶어?",
@@ -57,15 +57,14 @@ export const locales = {
       "너는 평범한 하루도 특별하게 만들어.",
       "오늘도, 매일도, 나는 너와 우리를 축하해.",
     ],
-    xoxo: "사랑을 담아,",
-    signature: "inaki",
+    signoff: "사랑해",
   },
 
   ja: {
     lang: "ja",
     dateLocale: "ja-JP",
-    title: "付き合ってくれる？",
-    description: "ドット絵の告白ページ。「いや」を押しても無駄ですよ。",
+    title: "デートしてくれる？",
+    description: "ドット絵のデート申し込みページ。「いや」を押しても無駄ですよ。",
     // DotGothic16 is a Japanese pixel typeface on Google Fonts.
     fontUI: "DotGothic16",
     fontNote: "DotGothic16",
@@ -74,7 +73,7 @@ export const locales = {
     fontHref:
       "https://fonts.googleapis.com/css2?family=DotGothic16&display=swap",
 
-    question: "付き合ってくれる？",
+    question: "デートしてくれる？",
     yes: "はい!",
     no: "いや",
     taunts: [
@@ -92,7 +91,7 @@ export const locales = {
     pressToContinue: "押して次へ ➔",
 
     pickADate: "日にちを選んで",
-    pickADateSub: "ふたりの小さな計画の日を選んでね。",
+    pickADateSub: "デート、いつがいい？",
     continue: "次へ ➔",
 
     whatWouldYouLikeToDo: "なにがしたい？",
@@ -118,7 +117,6 @@ export const locales = {
       "君がいると、なんでもない一日が 特別になる。",
       "今日も、これからも、君と ふたりのことを お祝いするよ。",
     ],
-    xoxo: "愛をこめて、",
-    signature: "inaki",
+    signoff: "好きです",
   },
 };

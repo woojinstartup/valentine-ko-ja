@@ -297,8 +297,7 @@ export default function App() {
                 <div className="flex justify-between items-end mt-4">
                   <div className="animate-pulse text-[#ff3366] text-4xl">▼</div>
                   <div className="text-right text-[#c9184a]">
-                    <p>{t.xoxo}</p>
-                    <p>{t.signature}</p>
+                    <p>{t.signoff}</p>
                   </div>
                 </div>
               </div>

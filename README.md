@@ -7,8 +7,8 @@ same five-step flow, same art, same animations, with only the language swapped.
 
 | | live | font |
 |---|---|---|
-| 한국어 | — | [Galmuri](https://github.com/quiple/galmuri) (SIL OFL) |
-| 日本語 | — | [DotGothic16](https://fonts.google.com/specimen/DotGothic16) (SIL OFL) |
+| 한국어 | **https://valentine-ko.vercel.app** | [Galmuri](https://github.com/quiple/galmuri) (SIL OFL) |
+| 日本語 | **https://valentine-ja.vercel.app** | [DotGothic16](https://fonts.google.com/specimen/DotGothic16) (SIL OFL) |
 
 ## How the two builds work
 
@@ -25,6 +25,8 @@ npm run build:ja   # dist/ for 日本語
 ```
 
 Everything a translator needs lives in `src/locales.js`.
+
+`./deploy.sh` builds both locales and pushes each to its own Vercel project.
 
 ## Effects carried over from the original
 

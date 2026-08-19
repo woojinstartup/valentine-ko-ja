@@ -30,18 +30,18 @@ export const locales = {
     yaySub: "좋다고 해줘서 정말 기뻐.",
     pressToContinue: "눌러서 계속하기 ➔",
 
-    pickADate: "날짜를 골라줘",
-    pickADateSub: "우리 데이트, 언제가 좋아?",
+    pickADate: "언제가 좋아?",
+    pickADateSub: "편한 날로 골라줘!",
     continue: "계속하기 ➔",
 
     whatWouldYouLikeToDo: "뭐 하고 싶어?",
     activities: [
       "저녁 데이트",
-      "영화의 밤",
+      "심야 영화",
       "커피 & 산책",
       "소풍",
       "미니 골프",
-      "깜짝 선물",
+      "방탈출",
     ],
     lockItIn: "확정! 🔒",
 
@@ -53,11 +53,11 @@ export const locales = {
     reply: "답장",
     noteFileName: "love_note.txt",
     note: [
-      "너는 어떤 모습이어도 정말 귀여워. 누가 뭐래도 신경 쓰지 마, 알겠지?",
-      "너는 평범한 하루도 특별하게 만들어.",
-      "오늘도, 매일도, 나는 너와 우리를 축하해.",
+      "너는 너가 귀여운거 알아?",
+      "귀여운 너랑 함께라면 평범한 하루도 특별해져",
+      "데이트 재밌게 하자!",
     ],
-    signoff: "사랑해",
+    signoff: "고마워 ㅎ",
   },
 
   ja: {
@@ -90,18 +90,18 @@ export const locales = {
     yaySub: "はいって言ってくれて 本当に嬉しい。",
     pressToContinue: "押して次へ ➔",
 
-    pickADate: "日にちを選んで",
-    pickADateSub: "デート、いつがいい？",
+    pickADate: "いつがいい？",
+    pickADateSub: "都合のいい日を選んでね！",
     continue: "次へ ➔",
 
     whatWouldYouLikeToDo: "なにがしたい？",
     activities: [
       "ディナーデート",
-      "映画の夜",
+      "レイトショー",
       "コーヒー & さんぽ",
       "ピクニック",
       "ミニゴルフ",
-      "おまかせ",
+      "脱出ゲーム",
     ],
     lockItIn: "けってい！🔒",
 
@@ -113,9 +113,9 @@ export const locales = {
     reply: "へんしん",
     noteFileName: "love_note.txt",
     note: [
-      "どんなときでも 君は本当にかわいいよ。だれに何を言われても気にしないで、ね？",
-      "君がいると、なんでもない一日が 特別になる。",
-      "今日も、これからも、君と ふたりのことを お祝いするよ。",
+      "自分がかわいいって知ってる？",
+      "かわいい君と一緒なら なんでもない一日も特別になる",
+      "デート 楽しもうね！",
     ],
     signoff: "好きです",
   },

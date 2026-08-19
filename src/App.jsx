@@ -5,10 +5,10 @@ const t = locales[__LOCALE__];
 
 // The card frame + gif combo repeats on every step.
 function Card({ src, alt, size = "big" }) {
-  const box =
-    size === "big"
-      ? "w-[240px] h-[240px] md:w-[280px] md:h-[280px]"
-      : "w-[180px] h-[180px]";
+  const box = {
+    big: "w-[240px] h-[240px] md:w-[280px] md:h-[280px]",
+    mid: "w-[200px] h-[200px] md:w-[240px] md:h-[240px]",
+  }[size];
   return (
     <div
       className={`relative flex justify-center items-center mb-5 ${box} drop-shadow-xl`}
@@ -176,27 +176,27 @@ export default function App() {
 
         {step === 2 && (
           <div className="flex flex-col items-center w-full animate-fade-in-up text-center">
-            <Card src="/assets/shy.gif" alt="Planning" size="small" />
-            <h1 className="text-3xl md:text-4xl mb-4 text-outline-white tracking-widest">
+            <Card src="/assets/shy.gif" alt="Planning" />
+            <h1 className="text-4xl md:text-5xl mb-5 text-outline-white tracking-widest">
               {t.pickADate}
             </h1>
-            <p className="text-outline-white text-[12px] md:text-[13px] mb-6 tracking-widest leading-loose">
+            <p className="text-outline-white text-lg md:text-xl mb-7 tracking-widest leading-loose">
               {t.pickADateSub}
             </p>
             <input
               type="date"
               value={date}
               onChange={(e) => setDate(e.target.value)}
-              className="bg-white border-4 border-[#ff3366] text-[#ff3366] p-3 mb-8 text-[13px] md:text-sm rounded-sm shadow-[4px_4px_0px_#ff3366] focus:outline-none cursor-pointer text-center"
+              className="bg-white border-4 border-[#ff3366] text-[#ff3366] p-4 mb-8 text-base md:text-lg rounded-sm shadow-[6px_6px_0px_#ff3366] focus:outline-none cursor-pointer text-center"
               style={{ fontFamily: `'${t.fontUI}', monospace` }}
             />
             <button
               onClick={() => {
                 if (date) setStep(3);
               }}
-              className={`text-[13px] md:text-sm py-4 px-6 rounded-sm border-4 transition-all ${
+              className={`text-base md:text-lg py-5 px-8 rounded-sm border-4 transition-all ${
                 date
-                  ? "bg-white text-[#ff3366] border-[#ff3366] shadow-[4px_4px_0px_#ff3366] active:translate-y-1 active:shadow-[0px_0px_0px_#ff3366] cursor-pointer"
+                  ? "bg-white text-[#ff3366] border-[#ff3366] shadow-[6px_6px_0px_#ff3366] active:translate-y-1 active:shadow-[0px_0px_0px_#ff3366] cursor-pointer"
                   : "bg-gray-200 text-gray-400 border-gray-400 shadow-[4px_4px_0px_gray] cursor-not-allowed"
               }`}
             >
@@ -207,8 +207,8 @@ export default function App() {
 
         {step === 3 && (
           <div className="flex flex-col items-center w-full animate-fade-in-up text-center">
-            <Card src="/assets/excited.gif" alt="Excited to pick" size="small" />
-            <h1 className="text-2xl md:text-3xl mb-8 text-outline-white tracking-widest leading-loose">
+            <Card src="/assets/excited.gif" alt="Excited to pick" size="mid" />
+            <h1 className="text-3xl md:text-4xl mb-8 text-outline-white tracking-widest leading-loose">
               {t.whatWouldYouLikeToDo}
             </h1>
             <div className="grid grid-cols-2 gap-3 md:gap-4 w-full max-w-[400px] mb-8 px-4">
@@ -216,7 +216,7 @@ export default function App() {
                 <button
                   key={a}
                   onClick={() => setActivity(a)}
-                  className={`text-[11px] md:text-[13px] py-4 px-2 rounded-sm border-4 transition-all shadow-[4px_4px_0px_#ff3366] active:translate-y-1 active:shadow-[0px_0px_0px_#ff3366] flex items-center justify-center text-center leading-loose ${
+                  className={`text-[13px] md:text-[15px] py-5 px-2 rounded-sm border-4 transition-all shadow-[4px_4px_0px_#ff3366] active:translate-y-1 active:shadow-[0px_0px_0px_#ff3366] flex items-center justify-center text-center leading-loose ${
                     activity === a
                       ? "bg-[#ff3366] text-white border-white shadow-[4px_4px_0px_white]"
                       : "bg-white text-[#ff3366] border-[#ff3366]"
@@ -230,9 +230,9 @@ export default function App() {
               onClick={() => {
                 if (activity) setStep(4);
               }}
-              className={`text-[13px] md:text-sm py-4 px-6 rounded-sm border-4 transition-all ${
+              className={`text-base md:text-lg py-5 px-8 rounded-sm border-4 transition-all ${
                 activity
-                  ? "bg-white text-[#ff3366] border-[#ff3366] shadow-[4px_4px_0px_#ff3366] active:translate-y-1 active:shadow-[0px_0px_0px_#ff3366] cursor-pointer"
+                  ? "bg-white text-[#ff3366] border-[#ff3366] shadow-[6px_6px_0px_#ff3366] active:translate-y-1 active:shadow-[0px_0px_0px_#ff3366] cursor-pointer"
                   : "bg-gray-200 text-gray-400 border-gray-400 shadow-[4px_4px_0px_gray] cursor-not-allowed"
               }`}
             >

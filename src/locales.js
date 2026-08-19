@@ -87,8 +87,8 @@ export const locales = {
     ],
 
     yay: "やった！",
-    yaySub: "はいって言ってくれて 本当に嬉しい。",
-    pressToContinue: "押して次へ ➔",
+    yaySub: "はいって言ってくれて本当に嬉しい",
+    pressToContinue: "次へ ➔",
 
     pickADate: "いつがいい？",
     pickADateSub: "都合のいい日を選んでね！",
